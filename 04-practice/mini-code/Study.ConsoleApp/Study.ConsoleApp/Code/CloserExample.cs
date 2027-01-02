@@ -5,7 +5,7 @@ using System.Text;
 
 namespace Study.ConsoleApp.Code
 {
-    // 문제와 해답: mini-code/2027-01-01.md
+    // 문제와 해답: mini-code/question/2027-01-01.md
     public class CloserExample
     {
         //========================================================

@@ -8,6 +8,10 @@ internal class Program
 
         //CloserExample.Example1();
         //CloserExample.Example2();
-        CloserExample.Run();
+        //CloserExample.Run();
+
+        ValueReferenceExample.Example1();
+        ValueReferenceExample.Example2();
+        ValueReferenceExample.Example3();
     }
 }
